@@ -1,0 +1,11 @@
+1
+00:00:00,000 --> 00:00:08,010
+Engineers build artificial organs as temporary bridges or permanent replacements!
+
+2
+00:00:08,010 --> 00:00:14,500
+They restore physiology through mechanical, electrical, or biochemical engineering.
+
+3
+00:00:14,500 --> 00:00:19,730
+The big four: artificial kidney, liver, pancreas, and heart valves!

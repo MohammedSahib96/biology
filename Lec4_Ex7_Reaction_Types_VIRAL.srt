@@ -1,0 +1,11 @@
+1
+00:00:00,000 --> 00:00:06,650
+Let's classify three real biological and lab reactions!
+
+2
+00:00:06,650 --> 00:00:19,670
+Respiration is combustion; catalase breaking 2H2O2 into 2H2O + O2 is decomposition!
+
+3
+00:00:19,670 --> 00:00:29,780
+Acid + Base -> Salt + Water is double-displacement. Week 4 complete!

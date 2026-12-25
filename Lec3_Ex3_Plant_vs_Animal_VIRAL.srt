@@ -1,0 +1,11 @@
+1
+00:00:00,000 --> 00:00:08,040
+Plants and animals are both eukaryotes—four big clues tell them apart!
+
+2
+00:00:08,040 --> 00:00:18,400
+Plants have a rigid cellulose wall, green solar-panel chloroplasts, and one giant central vacuole.
+
+3
+00:00:18,400 --> 00:00:25,610
+Animal cells skip the wall and chloroplasts, have small vacuoles, and flexible shapes!

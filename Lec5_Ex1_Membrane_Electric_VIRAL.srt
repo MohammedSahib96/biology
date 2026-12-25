@@ -1,0 +1,11 @@
+1
+00:00:00,000 --> 00:00:08,210
+Your cell membrane acts like a smart fence and a tiny battery separating ions!
+
+2
+00:00:08,210 --> 00:00:16,830
+Ion channels and active pumps separate Na+, K+, and Cl- across the barrier.
+
+3
+00:00:16,830 --> 00:00:25,500
+Unequal charge builds voltage—the physical basis of every biosignal!

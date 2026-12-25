@@ -1,0 +1,11 @@
+1
+00:00:00,000 --> 00:00:08,290
+Sensors must balance sensitivity, selectivity, and wide dynamic range.
+
+2
+00:00:08,290 --> 00:00:16,080
+Wearables & implants need miniaturization, low power, and biocompatibility.
+
+3
+00:00:16,080 --> 00:00:24,410
+Aging & temperature cause sensor drift—so recalibration keeps readings accurate!

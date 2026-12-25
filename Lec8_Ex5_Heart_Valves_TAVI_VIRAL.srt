@@ -1,0 +1,11 @@
+1
+00:00:00,000 --> 00:00:05,870
+Mechanical valves last decades but require lifelong blood thinners.
+
+2
+00:00:05,870 --> 00:00:10,840
+Biological tissue valves skip blood thinners but wear out sooner.
+
+3
+00:00:10,840 --> 00:00:17,500
+TAVI implants a collapsible valve via catheter—no open-heart surgery!

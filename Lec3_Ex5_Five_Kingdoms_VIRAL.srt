@@ -1,0 +1,11 @@
+1
+00:00:00,000 --> 00:00:08,510
+Biologists sort millions of living species into five awesome kingdoms!
+
+2
+00:00:08,510 --> 00:00:19,930
+Monera is bacteria, Protista is amoebas, and Fungi like mushrooms absorb nutrients.
+
+3
+00:00:19,930 --> 00:00:27,260
+Plantae makes food from sunlight, and Animalia eats other organisms. Week 3 complete!

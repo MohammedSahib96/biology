@@ -1,0 +1,11 @@
+1
+00:00:00,000 --> 00:00:06,750
+Even at rest, a neuron holds about -70 mV inside relative to outside!
+
+2
+00:00:06,750 --> 00:00:15,340
+The Na+/K+ pump burns ATP to push ions uphill—like a non-stop battery charger.
+
+3
+00:00:15,340 --> 00:00:24,670
+Nernst computes one ion's equilibrium; GHK combines Na+, K+, and Cl- by permeability.

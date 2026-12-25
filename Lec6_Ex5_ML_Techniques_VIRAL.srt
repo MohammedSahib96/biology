@@ -1,0 +1,11 @@
+1
+00:00:00,000 --> 00:00:09,390
+3 ML types: supervised (labels), unsupervised (clusters), reinforcement (rewards)!
+
+2
+00:00:09,390 --> 00:00:16,750
+Always split data into training set (fit) and separate testing set (evaluate).
+
+3
+00:00:16,750 --> 00:00:23,040
+Overfitting memorizes noise and fails on new patients. Week 6 complete!

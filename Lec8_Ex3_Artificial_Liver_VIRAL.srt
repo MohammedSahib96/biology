@@ -1,0 +1,11 @@
+1
+00:00:00,000 --> 00:00:06,130
+The liver handles both detox and biochemical synthesis—hard to replace!
+
+2
+00:00:06,130 --> 00:00:12,850
+MARS uses albumin dialysate to remove water-soluble and albumin-bound toxins.
+
+3
+00:00:12,850 --> 00:00:20,260
+Bioartificial livers use living hepatocytes on a scaffold for synthesis too!

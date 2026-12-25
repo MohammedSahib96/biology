@@ -1,0 +1,11 @@
+1
+00:00:00,000 --> 00:00:07,260
+Three simple rules explain all living things on Earth—scientists call this Cell Theory.
+
+2
+00:00:07,260 --> 00:00:20,410
+Rule 1: all living things are made of cells. Rule 2: cells are the basic building blocks.
+
+3
+00:00:20,410 --> 00:00:29,980
+Rule 3: every new cell comes from a pre-existing cell dividing into two!

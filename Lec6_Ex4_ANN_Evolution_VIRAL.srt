@@ -1,0 +1,11 @@
+1
+00:00:00,000 --> 00:00:08,880
+ANNs began in 1943 (McCulloch-Pitts) and 1958 (Perceptron): weighted sum + threshold.
+
+2
+00:00:08,880 --> 00:00:15,600
+After two AI winters, backpropagation sparked the 2012+ deep learning boom!
+
+3
+00:00:15,600 --> 00:00:22,740
+CNNs process images like the visual cortex; RNNs handle speech & time-series.

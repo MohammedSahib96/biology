@@ -1,0 +1,11 @@
+1
+00:00:00,000 --> 00:00:06,830
+Potassium channels shape both resting voltage and action potential duration!
+
+2
+00:00:06,830 --> 00:00:15,340
+Leak K+ channels stay partly open to keep resting membrane potential negative.
+
+3
+00:00:15,340 --> 00:00:23,630
+Voltage-gated K+ channels open slightly after Na+ to repolarize cleanly.

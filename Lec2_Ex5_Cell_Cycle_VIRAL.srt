@@ -1,0 +1,11 @@
+1
+00:00:00,000 --> 00:00:08,830
+How does one cell become two identical cells? It follows the 4-step cell cycle dance!
+
+2
+00:00:08,830 --> 00:00:20,920
+G1 grows big, S photocopies DNA, G2 prepares, and M phase splits into two daughter cells!
+
+3
+00:00:20,920 --> 00:00:33,560
+Humans pack DNA into 46 chromosomes—23 pairs—and strict cycle control prevents cancer.

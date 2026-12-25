@@ -1,0 +1,11 @@
+1
+00:00:00,000 --> 00:00:06,490
+Your skin uses a smart team of 4 mechanical receptors at different depths!
+
+2
+00:00:06,490 --> 00:00:14,490
+Meissner feels light touch; deep Pacinian detects strong pressure & fast vibration.
+
+3
+00:00:14,490 --> 00:00:20,340
+Merkel cells sense fine texture; Ruffini endings detect skin stretch.

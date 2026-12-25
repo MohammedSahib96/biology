@@ -1,0 +1,11 @@
+1
+00:00:00,000 --> 00:00:08,660
+All cells live in either a tiny open studio apartment or a big mansion with separate rooms!
+
+2
+00:00:08,660 --> 00:00:17,140
+Prokaryotes like bacteria are the studio—NO nucleus, DNA floats free.
+
+3
+00:00:17,140 --> 00:00:27,030
+Eukaryotes are the mansion—true nucleus bedroom plus organelle rooms!

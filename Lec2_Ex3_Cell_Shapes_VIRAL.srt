@@ -1,0 +1,11 @@
+1
+00:00:00,000 --> 00:00:07,530
+Why aren't all cells the same shape? Because in biology and engineering, shape matches the job!
+
+2
+00:00:07,530 --> 00:00:18,370
+Red blood cells are flat frisbees carrying oxygen; neurons are long wires sending signals fast.
+
+3
+00:00:18,370 --> 00:00:27,110
+Epithelial cells stack like a strong brick shield wall to protect your body's surfaces!

@@ -1,0 +1,11 @@
+1
+00:00:00,000 --> 00:00:08,520
+Transduction converts light, sound, smell, taste, and touch into electrical signals!
+
+2
+00:00:08,520 --> 00:00:14,930
+The cochlea acts like a bandpass filter bank separating low to high frequencies.
+
+3
+00:00:14,930 --> 00:00:22,660
+Taste reads 5 qualities; smell combines hundreds of receptors into scent patterns.

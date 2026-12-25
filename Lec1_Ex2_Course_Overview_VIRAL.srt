@@ -1,0 +1,11 @@
+1
+00:00:00,000 --> 00:00:10,210
+Think of Engineering Biology like a superhero manual for the human body across 15 weeks.
+
+2
+00:00:10,210 --> 00:00:25,160
+Your heart is a water pump, your eye is a smart camera, and your nerves are a fiber optic network!
+
+3
+00:00:25,160 --> 00:00:39,510
+Learn biomimicry, biosensors, artificial organs, and mole chemistry—midterm is Week 7!

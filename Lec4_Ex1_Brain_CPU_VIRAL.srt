@@ -1,0 +1,11 @@
+1
+00:00:00,000 --> 00:00:08,890
+Your brain works like a CPU: sensory input, processing, and motor output!
+
+2
+00:00:08,890 --> 00:00:27,050
+EEG reads 5 frequency bands: Delta (<4 Hz), Theta (4-8), Alpha (8-13), Beta (13-30), Gamma (>30 Hz).
+
+3
+00:00:27,050 --> 00:00:39,540
+Engineers build myoelectric EMG prosthetic arms and DBS implants for Parkinson's!

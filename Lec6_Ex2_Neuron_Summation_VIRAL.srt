@@ -1,0 +1,11 @@
+1
+00:00:00,000 --> 00:00:08,620
+Dendrites receive inputs, soma adds them, axon fires, and synapse passes it on!
+
+2
+00:00:08,620 --> 00:00:17,960
+EPSP excites toward threshold; IPSP inhibits away from threshold.
+
+3
+00:00:17,960 --> 00:00:27,360
+Synaptic summation fires ONLY if total exceeds threshold—just like an ANN!

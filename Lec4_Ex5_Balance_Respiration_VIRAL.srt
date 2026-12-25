@@ -1,0 +1,11 @@
+1
+00:00:00,000 --> 00:00:09,220
+Balance cellular respiration step by step: C6H12O6 + O2 -> CO2 + H2O.
+
+2
+00:00:09,220 --> 00:00:18,560
+Left has 6 C -> put 6 before CO2. Left has 12 H -> put 6 before H2O.
+
+3
+00:00:18,560 --> 00:00:34,130
+Right has 18 O -> glucose has 6, so O2 needs 12 -> put 6 before O2!

@@ -1,0 +1,11 @@
+1
+00:00:00,000 --> 00:00:07,120
+Bio-inspired multi-sensor arrays team up with ML pattern recognition!
+
+2
+00:00:07,120 --> 00:00:14,860
+E-Nose uses MOS gas sensors; E-Tongue uses ion-selective electrodes.
+
+3
+00:00:14,860 --> 00:00:23,900
+E-Skin wraps robots & prosthetics in flexible touch arrays. Week 7 complete!

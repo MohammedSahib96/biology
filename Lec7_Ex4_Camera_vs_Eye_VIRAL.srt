@@ -1,0 +1,11 @@
+1
+00:00:00,000 --> 00:00:07,210
+Digital cameras use uniform CCD/CMOS pixel grids with fixed dynamic range.
+
+2
+00:00:07,210 --> 00:00:16,170
+The retina packs sharp cones in the fovea and motion-sensing rods at the edges!
+
+3
+00:00:16,170 --> 00:00:24,150
+Rapid eye saccades aim the fovea—inspiring foveated rendering to save compute.

@@ -1,0 +1,11 @@
+1
+00:00:00,000 --> 00:00:07,780
+Hemodialysis filters blood outside through a semi-permeable membrane.
+
+2
+00:00:07,780 --> 00:00:14,290
+Peritoneal dialysis uses your belly lining at home for gentler filtering.
+
+3
+00:00:14,290 --> 00:00:22,380
+~1,000,000 parallel nephrons inspire compact wearable artificial kidneys!

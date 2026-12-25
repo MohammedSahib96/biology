@@ -1,0 +1,11 @@
+1
+00:00:00,000 --> 00:00:08,730
+Surface sensors listen to millions of cells: ECG heart, EEG brain, EMG muscle!
+
+2
+00:00:08,730 --> 00:00:19,570
+ECG trace: P wave = atrial depol., QRS = ventricular depol., T = ventricular repol.
+
+3
+00:00:19,570 --> 00:00:28,600
+EEG tracks brain states & epilepsy; EMG powers prosthetic arms. Week 5 complete!

@@ -1,0 +1,11 @@
+1
+00:00:00,000 --> 00:00:10,920
+Your eye is a digital camera: cornea/pupil = aperture, lens = focus, retina = sensor!
+
+2
+00:00:10,920 --> 00:00:20,970
+Rod cells handle dim low-light vision; cone cells capture color and crisp bright detail.
+
+3
+00:00:20,970 --> 00:00:34,770
+Cataracts get ultrasound phaco + IOL, and bionic eyes like Argus II stimulate the retina!

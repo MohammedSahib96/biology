@@ -1,0 +1,11 @@
+1
+00:00:00,000 --> 00:00:06,670
+Three chemistry superpowers unlock metabolism and biosensor calculations!
+
+2
+00:00:06,670 --> 00:00:20,480
+Change coefficients only (never subscripts), and 1 mole = 6.022 × 10²³ particles!
+
+3
+00:00:20,480 --> 00:00:32,590
+Five reaction families: combination, decomposition, single/double displacement, combustion.
